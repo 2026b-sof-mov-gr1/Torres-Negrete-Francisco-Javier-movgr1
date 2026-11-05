@@ -1,0 +1,1 @@
+export const saludo = 'Hola Mundo! Texto en Horizontal';
